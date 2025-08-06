@@ -36,6 +36,10 @@ const getColor = (color) => {
             return `${chalk.bgMagentaBright('US')}.`
         case 'JP':
             return `${chalk.bgWhiteBright('JP')}.`
+        case 'AE':
+            return `${chalk.bgBlackBright('AE')}.`
+        case 'KR':
+            return `${chalk.bgGrey('KR')}.`
     }
 }
 
